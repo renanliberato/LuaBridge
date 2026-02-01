@@ -1,0 +1,45 @@
+# Build results
+bin/
+obj/
+out/
+
+# VS / VSCode / Rider
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.rider
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+packages.lock.json
+# NOTE: keep packages.lock.json if you use NuGet lock files
+
+# dotnet tools
+.dotnet/
+.dotnet-tools.json
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish / artifacts
+publish/
+artifacts/
+
+# Local history / logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
